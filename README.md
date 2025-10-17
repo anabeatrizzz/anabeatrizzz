@@ -72,8 +72,3 @@
     <a target="_blank" href="https://codepen.io/anabeatrizzz"><img src="https://img.shields.io/badge/CodePen-000000?logo=CodePen&labelColor=000000&style=for-the-badge" /></a>
     <a target="_blank" href="https://repl.it/@AnaBeatriz7"><img src="https://img.shields.io/badge/Repl.it-667881?logo=replit&labelColor=f2f2f2&style=for-the-badge" /></a>
 </p>
-
-<h2>☕️ Me apoie</h2>
-<p>
-    <a href="https://www.buymeacoffee.com/anabeatrizzz" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-red.png" alt="Buy Me A Coffee" height="30px" ></a>
-</p>
