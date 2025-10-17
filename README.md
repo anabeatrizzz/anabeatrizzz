@@ -12,7 +12,7 @@
 ![](./src/header.png)
 <a href="https://reactnative.dev/"><img src="https://reactnative.dev/img/logo-og.png" align="right" height="48" width="48" ></a>
 
-![Banner](https://capsule-render.vercel.app/api?type=venom&height=200&color=0:61DAFB,100:21A1F1&text=%20AnaBeatriz&textBg=false&desc=(she/her/ela)&descAlign=79&fontAlign=50&descAlignY=70&fontColor=f7f5f5)
+![Banner](https://capsule-render.vercel.app/api?type=venom&height=200&color=0:61DAFB,100:21A1F1&text=%20Anabeatrizzz&textBg=false&desc=(she/her/ela)&descAlign=79&fontAlign=50&descAlignY=70&fontColor=f7f5f5)
 <p align="center">I'm a developer passionate about mobile and web development. I won the <a href="https://github.com/codigofalado/desafio333/pull/41">Desafio333 de janeiro/2020</a> and love building creative projects!</p>
 
 <h3>Quick Links</h3>
