@@ -23,7 +23,7 @@
 </div>
 
 <br>
-<a href="https://github.com/anabeatrizzz"> <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDZhOWMybm8wcDk5cGIzMXgzeWI2ZXN2eDZ6NDN2dHJwN2hsZWJiNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SWoSkN6DxTszqIKEqv/giphy.gif" width="40%" align="right" style="border-radius:10px; animation: float 6s ease-in-out infinite;" alt="Coding GIF">
+<a href="https://github.com/anabeatrizzz"> <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2Z6anpvNWN1YzNmdjE5Y3Z5cG95c3RhNnh5dzljZnUzb2Y5NzgwYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L1R1tvI9svkIWwpVYr/giphy.gif" width="40%" align="right" style="border-radius:10px; animation: float 6s ease-in-out infinite;" alt="Coding GIF">
 </a>
 
 <ul>
